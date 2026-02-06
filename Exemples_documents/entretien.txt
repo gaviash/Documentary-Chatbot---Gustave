@@ -1,0 +1,62 @@
+Parcours :
+
+Bac spe maths et info (-> info toujours present) - Mention Bien (15 et des poussieres)
+L1 portail Sciences formelles (-Maths 3 matières,sciences des données,éléments de programmation)
+A la fin de l'année on choisit notre licence -> L2 info DANT -> Developpement web,maths discretes,structures de données,Shell et Systèmes,architecture des ordinateurs,POO,Bases de données,Algorithmie)
+
+
+Réalisations personnelles :
+
+Au niveau de base44,
+j'ai fait le site de maman (avec envoi de mail,reservations,confirmation,panel admin,etc)
+le site de Laurent (Aide personnelle dans un cadre professionnel - Avec reunions, feedback,suivi technique,aide utilisateur)
+Projets de la fac
+oizo
+Masked - La demo
+
+Culture personnelle et investissement :
+
+j'adore ca,je me cultive autour de ca,je fais des exercices en vacances
+Je trouve ca passionnant.
+Dans mon entourage je suis souvent la reference quand il s'agit d'informatique.
+Cela fait partie de mon quotidien,ebn dehors meme des etudes.
+J'aime bidouiller,cracker,comprendre,lire et appliquer.
+J'apprends vite quand il s'agit d'informatique
+Mon père est responsable innovation et architecture chez bolton group,il teste donc des nouvelles technologies tres souvent,et c'est souvent moi qui s'occupe de les installer et des les tester quand c'est physique.Quand c'est numerique il m'en partage l'acces,ce qui enrichit mon quotidien.
+
+sciences des données et connaissances mathématiques :
+
+Chaque sujet a fait l'objet d'une pratique sur des dataset
+Etudes de données en dataset de variable qualitatives et quantitatives,
+Correlation-regressions
+Clustering (k-means)
+Optimisation -> Methode du point fixe - Newton - Descente de gradient - Dichotomie
+variables discretes
+Variables continues -> Lois (uniforme,exponentielle,normale) et vraisemblance des lois
+Maximisation de vraisemblance sur une loi normale (-> generation d'images de chiffres via la loi normale)
+Probabilités - Theoreme de bayes (naive bayes) (naive est la version dans laquelle on suppose l'independance conditionnelle)
+KNN ( K plus proches voisins)
+Regression logistique
+
++ différentes matières de maths étalées sur ces deux années.
+
+
+
+Informations personnelles (comme les qualites etc):
+Besoin de recul
+
+
+Infos sur l'entreprise :
+International
+Conseil en data pour trasnformer les données en quelque chose de concret
+
+
+A dire au niveau des infos du stage :
+
+Ca peut durer plus que 3 mois
+Je ne suis dispo que les jeudi et vendredi, sauf pendant les vacances
+Ca doit etre remunéré sinon la fac n'accepte pas
+
+
+Questions :
+Dans le stage les missions ressemblent le plus souvent a quoi (pour me preparer)
